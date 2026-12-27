@@ -1,0 +1,28 @@
+# dependências
+node_modules/
+.pnpm-store/
+.vite/
+
+# build e caches
+dist/
+.wrangler/
+.dev.vars
+*.tsbuildinfo
+.cache/
+
+# sistema e editores
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# arquivos temporários / brutos pesados
+public/images/raw/
+tmp/
+*.tmp
