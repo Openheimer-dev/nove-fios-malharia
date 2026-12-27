@@ -1,0 +1,20 @@
+/* CSS crítico mínimo do carregador — carregado antes do CSS principal. */
+#loader {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  place-items: center;
+  background: #f3efe7;
+  color: #1b1a17;
+}
+
+html.js-loading #loader,
+html.loader-out #loader {
+  display: grid;
+}
+
+html.js-loading,
+html.js-loading body {
+  overflow: hidden;
+}

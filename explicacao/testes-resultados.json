@@ -1,0 +1,645 @@
+{
+  "ranAt": "2026-12-27T02:34:14.152Z",
+  "baseUrl": "http://127.0.0.1:4174",
+  "chromium": "/home/open/.nix-profile/bin/chromium",
+  "total": 127,
+  "passed": 127,
+  "failed": 0,
+  "results": [
+    {
+      "name": "[mobile-360 360x800] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":137,\"releasedAt\":1970,\"hiddenAt\":2590,\"now\":2668}"
+    },
+    {
+      "name": "[mobile-360 360x800] carregador some em até 4 s",
+      "ok": true,
+      "detail": "2590 ms desde o início da navegação"
+    },
+    {
+      "name": "[mobile-360 360x800] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[mobile-360 360x800] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[mobile-360 360x800] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[mobile-360 360x800] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[mobile-360 360x800] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile-360 360x800] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":360,\"scrollWidth\":360,\"bodyScrollWidth\":360,\"offenders\":[]}"
+    },
+    {
+      "name": "[mobile-360 360x800] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":15,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[mobile-360 360x800] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[mobile-360 360x800] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[mobile-360 360x800] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":360,\"scrollWidth\":360,\"bodyScrollWidth\":360,\"offenders\":[]}"
+    },
+    {
+      "name": "[mobile-360 360x800] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[mobile-360 360x800] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[mobile-390 390x844] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":119,\"releasedAt\":1429,\"hiddenAt\":2049,\"now\":2078}"
+    },
+    {
+      "name": "[mobile-390 390x844] carregador some em até 4 s",
+      "ok": true,
+      "detail": "2049 ms desde o início da navegação"
+    },
+    {
+      "name": "[mobile-390 390x844] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[mobile-390 390x844] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[mobile-390 390x844] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[mobile-390 390x844] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[mobile-390 390x844] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile-390 390x844] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"offenders\":[]}"
+    },
+    {
+      "name": "[mobile-390 390x844] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":15,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[mobile-390 390x844] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[mobile-390 390x844] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[mobile-390 390x844] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":390,\"scrollWidth\":390,\"bodyScrollWidth\":390,\"offenders\":[]}"
+    },
+    {
+      "name": "[mobile-390 390x844] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[mobile-390 390x844] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[tablet-768 768x1024] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":159,\"releasedAt\":1580,\"hiddenAt\":2200,\"now\":2210}"
+    },
+    {
+      "name": "[tablet-768 768x1024] carregador some em até 4 s",
+      "ok": true,
+      "detail": "2200 ms desde o início da navegação"
+    },
+    {
+      "name": "[tablet-768 768x1024] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[tablet-768 768x1024] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[tablet-768 768x1024] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[tablet-768 768x1024] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[tablet-768 768x1024] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[tablet-768 768x1024] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"offenders\":[]}"
+    },
+    {
+      "name": "[tablet-768 768x1024] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":15,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[tablet-768 768x1024] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[tablet-768 768x1024] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[tablet-768 768x1024] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":768,\"scrollWidth\":768,\"bodyScrollWidth\":768,\"offenders\":[]}"
+    },
+    {
+      "name": "[tablet-768 768x1024] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[tablet-768 768x1024] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":297,\"releasedAt\":2943,\"hiddenAt\":3238,\"now\":3292}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] carregador some em até 4 s",
+      "ok": true,
+      "detail": "3238 ms desde o início da navegação"
+    },
+    {
+      "name": "[laptop-1366 1366x768] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[laptop-1366 1366x768] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[laptop-1366 1366x768] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[laptop-1366 1366x768] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":1366,\"scrollWidth\":1366,\"bodyScrollWidth\":1366,\"offenders\":[]}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":12,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[laptop-1366 1366x768] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[laptop-1366 1366x768] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":1366,\"scrollWidth\":1366,\"bodyScrollWidth\":1366,\"offenders\":[]}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[laptop-1366 1366x768] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":133,\"releasedAt\":2044,\"hiddenAt\":2665,\"now\":2693}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] carregador some em até 4 s",
+      "ok": true,
+      "detail": "2665 ms desde o início da navegação"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop-1920 1920x1080] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":1920,\"scrollWidth\":1920,\"bodyScrollWidth\":1920,\"offenders\":[]}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":12,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":1920,\"scrollWidth\":1920,\"bodyScrollWidth\":1920,\"offenders\":[]}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[desktop-1920 1920x1080] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[landscape-844 844x390] 1ª visita da sessão mostra o carregador animado",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":292,\"releasedAt\":2376,\"hiddenAt\":3008,\"now\":3043}"
+    },
+    {
+      "name": "[landscape-844 844x390] carregador some em até 4 s",
+      "ok": true,
+      "detail": "3008 ms desde o início da navegação"
+    },
+    {
+      "name": "[landscape-844 844x390] carregador marcado como visto na sessão",
+      "ok": true,
+      "detail": "{\"jsLoading\":false,\"display\":\"none\",\"visibility\":\"hidden\",\"hidden\":true,\"seen\":\"1\"}"
+    },
+    {
+      "name": "[landscape-844 844x390] hero visível com título e itálico",
+      "ok": true,
+      "detail": "{\"text\":\"O luxo morano toque.\",\"heroVisible\":true,\"emItalic\":\"italic\",\"heroFont\":\"\\\"Fraunces Variable\\\", Fraunces, Georgia, \\\"Times New Roman\\\", serif\",\"fontsReady\":true,\"loadedFonts\":[\"Fraunces Variable normal\",\"Fraunces Variable italic\",\"Manrope Variable normal\"]}"
+    },
+    {
+      "name": "[landscape-844 844x390] fontes auto-hospedadas carregadas",
+      "ok": true,
+      "detail": "Fraunces Variable normal, Fraunces Variable italic, Manrope Variable normal"
+    },
+    {
+      "name": "[landscape-844 844x390] todas as seções presentes e com altura",
+      "ok": true,
+      "detail": "9 seções"
+    },
+    {
+      "name": "[landscape-844 844x390] rodapé presente",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[landscape-844 844x390] sem rolagem lateral no topo",
+      "ok": true,
+      "detail": "{\"vw\":844,\"scrollWidth\":844,\"bodyScrollWidth\":844,\"offenders\":[]}"
+    },
+    {
+      "name": "[landscape-844 844x390] todas as imagens visíveis carregaram (0 quebradas)",
+      "ok": true,
+      "detail": "{\"total\":27,\"visible\":15,\"broken\":[],\"missingAlt\":0,\"missingDims\":0,\"lazies\":26}"
+    },
+    {
+      "name": "[landscape-844 844x390] imagens com alt e dimensões intrínsecas",
+      "ok": true,
+      "detail": "sem alt: 0; sem width/height: 0"
+    },
+    {
+      "name": "[landscape-844 844x390] lazy loading ativo nas imagens secundárias",
+      "ok": true,
+      "detail": "26 imagens com loading=lazy"
+    },
+    {
+      "name": "[landscape-844 844x390] sem rolagem lateral após rolar tudo",
+      "ok": true,
+      "detail": "{\"vw\":844,\"scrollWidth\":844,\"bodyScrollWidth\":844,\"offenders\":[]}"
+    },
+    {
+      "name": "[landscape-844 844x390] 2ª visita na mesma sessão não repete o carregador",
+      "ok": true,
+      "detail": "{\"sawLoading\":false,\"loadingAt\":null,\"releasedAt\":null,\"hiddenAt\":null,\"jsLoading\":false,\"display\":\"none\"}"
+    },
+    {
+      "name": "[landscape-844 844x390] console limpo (sem erros nem requisições falhas)",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[falhas] com hero atrasada em 9 s, carregador aparece e some em até 4 s",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":162,\"releasedAt\":2082,\"hiddenAt\":2703,\"now\":2754}"
+    },
+    {
+      "name": "[falhas] site segue utilizável após liberar o loader sem a imagem",
+      "ok": true,
+      "detail": "{\"fallback\":false,\"line\":\"matrix(1, 0, 0, 1, 0, 0)\",\"loaderHidden\":true,\"loading\":false}"
+    },
+    {
+      "name": "[falhas] loader apareceu e ficou visível antes do failsafe",
+      "ok": true,
+      "detail": "{\"sawLoading\":true,\"loadingAt\":124,\"releasedAt\":2925,\"hiddenAt\":2925,\"now\":2964}"
+    },
+    {
+      "name": "[falhas] com JS bloqueado, failsafe revela o conteúdo em até 4 s",
+      "ok": true,
+      "detail": "2925 ms desde o início da navegação — {\"failTrace\":{\"sawLoading\":true,\"loadingAt\":124,\"releasedAt\":2925,\"hiddenAt\":2925,\"now\":2964},\"fallbackState\":{\"isFallback\":true,\"jsLoading\":false,\"loaderHidden\":true,\"h1Visible\":true,\"revealOpacity\":\"1\",\"seen\":\"1\",\"overflow\":true}}"
+    },
+    {
+      "name": "[desktop] Lenis e GSAP ativos",
+      "ok": true,
+      "detail": "{\"lenis\":true,\"gsap\":true,\"lineTransform\":\"matrix(1, 0, 0, 1, 0, 0)\"}"
+    },
+    {
+      "name": "[desktop] scroll suave do Lenis move a página e ativa header",
+      "ok": true,
+      "detail": "{\"y\":663,\"scrolled\":true}"
+    },
+    {
+      "name": "[desktop] link do menu rola até a Coleção",
+      "ok": true,
+      "detail": "{\"top\":90,\"hash\":\"#colecao\"}"
+    },
+    {
+      "name": "[desktop] fio SVG fixo é desenhado pelo scroll",
+      "ok": true,
+      "detail": "{\"layer\":\"block\",\"offset\":\"0.883832\"} → {\"offset\":\"0.846527\",\"dotOpacity\":\"0.95\"}"
+    },
+    {
+      "name": "[desktop] troca de cor (Mel) e tamanho (GG) atualiza foto, rótulos e link de compra",
+      "ok": true,
+      "detail": "{\"pressed\":\"true\",\"active\":true,\"hidden\":null,\"visibleOpacity\":\"1\",\"colorLabel\":\"Mel\",\"sizeLabel\":\"GG\",\"buy\":\"https://exemplo.com/comprar/sueter-serra?cor=mel&tamanho=GG\"}"
+    },
+    {
+      "name": "[desktop] seleção de cor e tamanho funciona por teclado",
+      "ok": true,
+      "detail": "{\"color\":\"Areia\",\"size\":\"M\",\"buy\":\"https://exemplo.com/comprar/sueter-serra?cor=areia&tamanho=M\",\"activeSlide\":\"areia\"}"
+    },
+    {
+      "name": "[desktop] O ponto fixa (pin) a cena no topo",
+      "ok": true,
+      "detail": "{\"top\":0,\"parent\":\"pin-spacer\",\"scale\":1,\"readout\":\"×1.0\",\"activeStep\":0}"
+    },
+    {
+      "name": "[desktop] scroll aproxima a câmera (zoom) e avança para a etapa 02",
+      "ok": true,
+      "detail": "{\"scale\":1.2099,\"readout\":\"×1.2\",\"activeStep\":1}"
+    },
+    {
+      "name": "[desktop] zoom chega ao fim com a etapa 03 ativa",
+      "ok": true,
+      "detail": "{\"scale\":1.3794,\"readout\":\"×1.4\",\"activeStep\":2}"
+    },
+    {
+      "name": "[desktop] botão de cor troca o close do ponto (Musgo) e a legenda",
+      "ok": true,
+      "detail": "{\"active\":\"musgo\",\"opacity\":\"1\",\"pressed\":\"true\",\"note\":\"A mesma trama sob uma luz mais funda.\"}"
+    },
+    {
+      "name": "[desktop] rolagem ativa a etapa 03 com imagem fixa correspondente",
+      "ok": true,
+      "detail": "{\"activeSlide\":2,\"count\":\"03\",\"label\":\"O ponto\",\"stickyTop\":117,\"rail\":\"0px\"}"
+    },
+    {
+      "name": "[desktop] lookbook tem parallax ativo (deslocamentos diferentes por imagem)",
+      "ok": true,
+      "detail": "[{\"t\":\"matrix(1, 0, 0, 1, 0, -2.83835)\",\"ty\":-2.83835},{\"t\":\"matrix(1, 0, 0, 1, 0, 4.05959)\",\"ty\":4.05959},{\"t\":\"matrix(1, 0, 0, 1, 0, -15.1663)\",\"ty\":-15.1663},{\"t\":\"matrix(1, 0, 0, 1, 0, 14.5592)\",\"ty\":14.5592}]"
+    },
+    {
+      "name": "[desktop] FAQ abre a primeira resposta",
+      "ok": true,
+      "detail": "{\"expanded\":\"true\",\"hidden\":false,\"height\":112,\"opacity\":\"1\"}"
+    },
+    {
+      "name": "[desktop] abrir a 2ª pergunta fecha a 1ª (acordeão)",
+      "ok": true,
+      "detail": "{\"firstExpanded\":\"false\",\"firstHidden\":true,\"secondExpanded\":\"true\",\"secondHidden\":false}"
+    },
+    {
+      "name": "[desktop] FAQ fecha pelo teclado (Enter)",
+      "ok": true,
+      "detail": "{\"expanded\":\"false\",\"hidden\":true}"
+    },
+    {
+      "name": "[desktop] formulário vazio mostra erro e foca o primeiro campo inválido",
+      "ok": true,
+      "detail": "{\"status\":\"Confira os campos destacados: nome (mínimo 2 letras), e-mail válido, assunto e mensagem (mínimo 10 caracteres).\",\"kind\":\"contact-form__status is-error\",\"active\":\"nome\"}"
+    },
+    {
+      "name": "[desktop] formulário válido prepara o e-mail (status de sucesso, sem backend)",
+      "ok": true,
+      "detail": "{\"status\":\"Tudo certo. Abrimos seu aplicativo de e-mail com a mensagem pronta — confira o destinatário e toque em enviar.\",\"kind\":\"contact-form__status is-ok\",\"stillHere\":true} mailto: []"
+    },
+    {
+      "name": "[desktop] console limpo durante todas as interações",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[],\"mailtoAttempts\":[]}"
+    },
+    {
+      "name": "[mobile-390] navegação desktop oculta e botão Menu visível",
+      "ok": true,
+      "detail": "{\"navDisplay\":\"none\",\"toggleDisplay\":\"flex\"}"
+    },
+    {
+      "name": "[mobile-390] menu mobile abre com foco no primeiro link e scroll travado",
+      "ok": true,
+      "detail": "{\"expanded\":\"true\",\"label\":\"Fechar\",\"menuClass\":true,\"ariaHidden\":\"false\",\"inert\":false,\"body\":true,\"lenisStopped\":true,\"focusInMenu\":true,\"focusTag\":\"01Coleção\"}"
+    },
+    {
+      "name": "[mobile-390] foco preso no menu (Tab/Shift+Tab circulam entre botão e links)",
+      "ok": true,
+      "detail": "{\"lastHref\":\"mailto:contato@exemplo.com\",\"wrapA\":{\"onToggle\":true,\"text\":\"Fechar\"},\"wrapB\":{\"inMenu\":true,\"href\":\"#colecao\"},\"wrapC\":{\"onToggle\":true},\"wrapD\":{\"inMenu\":true,\"href\":\"mailto:contato@exemplo.com\",\"text\":\"contato@exemplo.com\"}}"
+    },
+    {
+      "name": "[mobile-390] Esc fecha o menu e devolve o foco ao botão",
+      "ok": true,
+      "detail": "{\"expanded\":\"false\",\"menuOpen\":false,\"inert\":true,\"ariaHidden\":\"true\",\"body\":false,\"focusOnToggle\":true,\"lenisStopped\":false}"
+    },
+    {
+      "name": "[mobile-390] link do menu mobile fecha o menu e rola até O ponto",
+      "ok": true,
+      "detail": "{\"menuOpen\":false,\"body\":false,\"pontoTop\":0,\"y\":5741}"
+    },
+    {
+      "name": "[mobile-390] celular: sem pin, sem zoom, sem parallax, etapas e imagens em fluxo",
+      "ok": true,
+      "detail": "{\"stageParent\":\"ponto\",\"zoomTransform\":\"none\",\"stickyDisplay\":\"none\",\"lookTransform\":\"none\",\"stepsVisible\":true,\"stepMediaVisible\":\"block\",\"threadDisplay\":\"none\"}"
+    },
+    {
+      "name": "[mobile-390] troca de cor do ponto funciona no celular",
+      "ok": true,
+      "detail": "{\"active\":\"argila\",\"note\":\"O relevo ganha temperatura.\"}"
+    },
+    {
+      "name": "[mobile-390] console limpo no fluxo mobile",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[reduced-motion desktop] sem carregador animado, sem Lenis, conteúdo visível de imediato",
+      "ok": true,
+      "detail": "{\"jsAnim\":false,\"jsLoading\":false,\"lenis\":false,\"loaderDisplay\":\"none\",\"h1Height\":237,\"h1LineTransform\":\"none\",\"revealOpacity\":\"1\",\"marqueeAnimation\":\"none\",\"stageParent\":\"ponto\",\"zoomTransform\":\"none\",\"scrollBehavior\":\"auto\"}"
+    },
+    {
+      "name": "[reduced-motion desktop] animações contínuas desligadas e O ponto sem pin",
+      "ok": true,
+      "detail": "{\"marqueeAnimation\":\"none\",\"stageParent\":\"ponto\",\"zoom\":\"none\",\"scroll\":\"auto\"}"
+    },
+    {
+      "name": "[reduced-motion desktop] FAQ abre sem animação",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"expanded\":\"true\"}"
+    },
+    {
+      "name": "[reduced-motion desktop] troca de cor funciona sem animação",
+      "ok": true,
+      "detail": "mel"
+    },
+    {
+      "name": "[reduced-motion desktop] console limpo em reduced motion",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[reduced-motion mobile] sem carregador animado, sem Lenis, conteúdo visível de imediato",
+      "ok": true,
+      "detail": "{\"jsAnim\":false,\"jsLoading\":false,\"lenis\":false,\"loaderDisplay\":\"none\",\"h1Height\":104,\"h1LineTransform\":\"none\",\"revealOpacity\":\"1\",\"marqueeAnimation\":\"none\",\"stageParent\":\"ponto\",\"zoomTransform\":\"none\",\"scrollBehavior\":\"auto\"}"
+    },
+    {
+      "name": "[reduced-motion mobile] animações contínuas desligadas e O ponto sem pin",
+      "ok": true,
+      "detail": "{\"marqueeAnimation\":\"none\",\"stageParent\":\"ponto\",\"zoom\":\"none\",\"scroll\":\"auto\"}"
+    },
+    {
+      "name": "[reduced-motion mobile] FAQ abre sem animação",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"expanded\":\"true\"}"
+    },
+    {
+      "name": "[reduced-motion mobile] troca de cor funciona sem animação",
+      "ok": true,
+      "detail": "mel"
+    },
+    {
+      "name": "[reduced-motion mobile] console limpo em reduced motion",
+      "ok": true,
+      "detail": "{\"consoleErrors\":[],\"pageErrors\":[],\"requestFailures\":[]}"
+    },
+    {
+      "name": "[teclado] primeiro Tab foca o atalho \"Pular para o conteúdo\" visível",
+      "ok": true,
+      "detail": "{\"cls\":\"skip-link\",\"text\":\"Pular para o conteúdo\",\"top\":12}"
+    },
+    {
+      "name": "[teclado] Enter no atalho leva ao conteúdo principal",
+      "ok": true,
+      "detail": "{\"hash\":\"#conteudo\",\"active\":\"conteudo\"}"
+    },
+    {
+      "name": "[teclado] foco por teclado tem contorno visível",
+      "ok": true,
+      "detail": "{\"tag\":\"A\",\"text\":\"Ver a coleção\",\"outlineStyle\":\"solid\",\"outlineWidth\":\"2px\"}"
+    }
+  ]
+}

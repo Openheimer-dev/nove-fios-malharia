@@ -1,0 +1,54 @@
+:root {
+  /* Cores — Nove Fios */
+  --paper: #f3efe7;
+  --paper-2: #faf7f1;
+  --paper-3: #eae3d8;
+  --ink: #1b1a17;
+  --ink-soft: #4d483f;
+  --moss: #4d5643;
+  --moss-deep: #2b3126;
+  --moss-dark: #1f241c;
+  --clay: #b4694c;
+  --clay-deep: #8e4a31;
+  --clay-light: #e0a589;
+  --sand: #d9d0c2;
+  --sand-deep: #bdb3a4;
+  --night: #141513;
+  --white: #fffdf9;
+
+  --line: rgba(27, 26, 23, 0.14);
+  --line-strong: rgba(27, 26, 23, 0.3);
+  --line-light: rgba(243, 239, 231, 0.18);
+
+  /* Tipografia */
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: clamp(0.72rem, 0.69rem + 0.14vw, 0.8rem);
+  --text-sm: clamp(0.86rem, 0.83rem + 0.16vw, 0.95rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  --text-lg: clamp(1.12rem, 1.04rem + 0.4vw, 1.32rem);
+  --text-h3: clamp(1.5rem, 1.22rem + 1.1vw, 2.25rem);
+  --text-section: clamp(2.55rem, 1.45rem + 4.1vw, 6.1rem);
+  --text-hero: clamp(3.3rem, 1.6rem + 7.2vw, 9rem);
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+  --container: 90rem;
+  --header-h: 5.1rem;
+  --section-pad: clamp(5.5rem, 11vw, 10.5rem);
+
+  /* Movimento */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --dur-fast: 0.28s;
+  --dur: 0.55s;
+  --dur-slow: 1.05s;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 4.35rem;
+    --gutter: 1.25rem;
+  }
+}

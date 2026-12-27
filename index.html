@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nove Fios — Malharia de autor | O luxo mora no toque</title>
+    <meta
+      name="description"
+      content="Nove Fios é uma malharia fictícia criada como template de site premium: tricô de ponto visível, caimento macio e acabamento em primeiro plano. Template privado, sem indexação."
+    />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <meta name="theme-color" content="#F3EFE7" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Nove Fios" />
+    <meta property="og:title" content="Nove Fios — O luxo mora no toque." />
+    <meta
+      property="og:description"
+      content="Tricô de ponto visível, caimento macio e acabamento que se sente antes de se ver. Template demonstrativo, privado e sem indexação."
+    />
+    <meta property="og:image" content="/images/og-nove-fios.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nove Fios — O luxo mora no toque." />
+    <meta name="twitter:image" content="/images/og-nove-fios.jpg" />
+
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      href="/images/hero-1600.avif"
+      imagesrcset="/images/hero-480.avif 480w, /images/hero-960.avif 960w, /images/hero-1600.avif 1600w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+
+    <!-- CSS crítico do carregador: garante a tela de abertura antes do CSS principal. -->
+    <link rel="stylesheet" href="/critical.css" />
+
+    <script>
+      /* Decide, antes da primeira pintura, se o carregador aparece (1ª visita da sessão).
+           Programado para nunca prender o site: failsafe absoluto em 2,8 s (teto de 4 s). */
+      (function () {
+        var root = document.documentElement;
+        var key = 'nf-loader-seen';
+        var reduce = false;
+        var show = false;
+        try {
+          reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        } catch (e) {}
+        if (!reduce) {
+          root.classList.add('js-anim');
+          try {
+            show = !sessionStorage.getItem(key);
+          } catch (e) {
+            show = true;
+          }
+        }
+        window.__nf = {
+          shown: show,
+          reduce: reduce,
+          start: (window.performance && performance.now()) || 0,
+        };
+        if (show) root.classList.add('js-loading');
+        window.setTimeout(function () {
+          var nf = window.__nf || {};
+          if (nf.forced || nf.loaderDone) return;
+          nf.forced = true;
+          root.classList.remove('js-loading');
+          if (!nf.ready) root.classList.add('is-fallback');
+          var l = document.getElementById('loader');
+          if (l) {
+            l.classList.add('is-done');
+            l.setAttribute('hidden', '');
+          }
+          root.classList.remove('loader-out');
+          try {
+            sessionStorage.setItem(key, '1');
+          } catch (e) {}
+        }, 2800);
+      })();
+    </script>
+    <noscript><link rel="stylesheet" href="/noscript.css" /></noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Carregando Nove Fios">
+      <div class="loader__inner">
+        <div class="loader__brand">
+          <svg class="loader__svg" viewBox="0 0 420 142" aria-hidden="true" focusable="false">
+            <path
+              class="loader__thread"
+              pathLength="1"
+              d="M10 46 C 24 12, 46 12, 52 46 S 78 80, 84 46 S 106 12, 112 46 S 138 80, 144 46 S 166 12, 172 46 S 198 80, 204 46 S 226 12, 232 46 S 258 80, 264 46 S 286 12, 292 46 S 318 80, 324 46 S 346 12, 352 46 S 378 80, 384 46 S 400 18, 410 44"
+            />
+            <text class="loader__word" x="210" y="124" text-anchor="middle">nove fios</text>
+          </svg>
+        </div>
+        <p class="loader__label"><span data-loader-word>Fio</span><span class="loader__dots" aria-hidden="true">…</span></p>
+        <div class="loader__bar" aria-hidden="true"><span class="loader__bar-fill" data-loader-bar></span></div>
+        <div class="loader__meta" aria-hidden="true"><span data-loader-progress>0%</span><span>Tecendo a marca</span></div>
+      </div>
+    </div>
+    <!--app-header-->
+    <!--app-main-->
+    <!--app-footer-->
+    <!--thread-layer-->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

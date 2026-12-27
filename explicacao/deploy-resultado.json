@@ -1,0 +1,461 @@
+{
+  "checkedAt": "2026-12-27T02:38:59.840Z",
+  "url": "https://nove-fios-malharia.mi-c-openheimer.workers.dev",
+  "passed": 31,
+  "total": 31,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "GET / responde 200",
+      "ok": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "X-Robots-Tag: noindex, nofollow, noarchive",
+      "ok": true,
+      "detail": "noindex, nofollow, noarchive"
+    },
+    {
+      "name": "HTML contém meta robots noindex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HTML contém título e lang pt-BR",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Cabeçalhos de segurança presentes",
+      "ok": true,
+      "detail": {
+        "xcto": "nosniff",
+        "xfo": "SAMEORIGIN",
+        "referrer": "strict-origin-when-cross-origin",
+        "permissions": "camera=(), microphone=(), geolocation=()"
+      }
+    },
+    {
+      "name": "robots.txt bloqueia indexação",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": "User-agent: * | Disallow: /",
+        "tag": "noindex, nofollow, noarchive"
+      }
+    },
+    {
+      "name": "Build referenciado no HTML (JS e CSS com hash)",
+      "ok": true,
+      "detail": {
+        "js": "/assets/index-CH8Uwarf.js",
+        "css": "/assets/style-9gyzkEN1.css"
+      }
+    },
+    {
+      "name": "JS com hash: 200, immutable, noindex, MIME correto",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "cache": "public, max-age=31536000, immutable",
+        "type": "text/javascript"
+      }
+    },
+    {
+      "name": "CSS com hash: 200, immutable, noindex, MIME correto",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "cache": "public, max-age=31536000, immutable",
+        "type": "text/css"
+      }
+    },
+    {
+      "name": "Imagem do hero: 200, image/avif, cache imutável, noindex",
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "type": "image/avif",
+        "cache": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "name": "Masters em /images/raw/ não são servidos (404)",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "_headers não é servido como arquivo (404)",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "Rota inexistente responde 404 com noindex",
+      "ok": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "[laptop-1366] página pública abre e o carregador some em até 4 s",
+      "ok": true,
+      "detail": {
+        "sawLoading": true,
+        "loadingAt": 158,
+        "releasedAt": 2291,
+        "hiddenAt": 2959,
+        "wallMs": 3756,
+        "detail": "2959 ms (trace) / 3756 ms (relógio do teste)"
+      }
+    },
+    {
+      "name": "[laptop-1366] fontes auto-hospedadas carregaram do domínio público",
+      "ok": true,
+      "detail": [
+        "Fraunces Variable normal",
+        "Fraunces Variable italic",
+        "Manrope Variable normal"
+      ]
+    },
+    {
+      "name": "[laptop-1366] 9 seções presentes e visíveis",
+      "ok": true,
+      "detail": {
+        "inicio": true,
+        "manifesto": true,
+        "colecao": true,
+        "ponto": true,
+        "processo": true,
+        "lookbook": true,
+        "sobre": true,
+        "perguntas": true,
+        "contato": true
+      }
+    },
+    {
+      "name": "[laptop-1366] nenhuma imagem quebrada (27 imagens no HTML)",
+      "ok": true,
+      "detail": {
+        "total": 27,
+        "broken": []
+      }
+    },
+    {
+      "name": "[laptop-1366] sem rolagem lateral",
+      "ok": true,
+      "detail": {
+        "scrollWidth": 1366,
+        "innerWidth": 1366
+      }
+    },
+    {
+      "name": "[laptop-1366] meta robots e título corretos",
+      "ok": true,
+      "detail": {
+        "metaRobots": "noindex, nofollow, noarchive",
+        "title": "Nove Fios — Malharia de autor | O luxo mora no toque",
+        "h1": "O luxo morano toque."
+      }
+    },
+    {
+      "name": "[laptop-1366] console limpo e todas as requisições 2xx/3xx",
+      "ok": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failed": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "[laptop-1366] nenhuma requisição a terceiros (sem Google Fonts, CDNs ou analytics)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "[laptop-1366] 2ª visita na sessão não repete o carregador",
+      "ok": true,
+      "detail": {
+        "jsLoading": false,
+        "display": "none",
+        "hidden": false,
+        "trace": {
+          "sawLoading": false,
+          "loadingAt": null,
+          "releasedAt": null,
+          "hiddenAt": null
+        }
+      }
+    },
+    {
+      "name": "[mobile-390] página pública abre e o carregador some em até 4 s",
+      "ok": true,
+      "detail": {
+        "sawLoading": true,
+        "loadingAt": 165,
+        "releasedAt": 2088,
+        "hiddenAt": 2717,
+        "wallMs": 3060,
+        "detail": "2717 ms (trace) / 3060 ms (relógio do teste)"
+      }
+    },
+    {
+      "name": "[mobile-390] fontes auto-hospedadas carregaram do domínio público",
+      "ok": true,
+      "detail": [
+        "Fraunces Variable normal",
+        "Fraunces Variable italic",
+        "Manrope Variable normal"
+      ]
+    },
+    {
+      "name": "[mobile-390] 9 seções presentes e visíveis",
+      "ok": true,
+      "detail": {
+        "inicio": true,
+        "manifesto": true,
+        "colecao": true,
+        "ponto": true,
+        "processo": true,
+        "lookbook": true,
+        "sobre": true,
+        "perguntas": true,
+        "contato": true
+      }
+    },
+    {
+      "name": "[mobile-390] nenhuma imagem quebrada (27 imagens no HTML)",
+      "ok": true,
+      "detail": {
+        "total": 27,
+        "broken": []
+      }
+    },
+    {
+      "name": "[mobile-390] sem rolagem lateral",
+      "ok": true,
+      "detail": {
+        "scrollWidth": 390,
+        "innerWidth": 390
+      }
+    },
+    {
+      "name": "[mobile-390] meta robots e título corretos",
+      "ok": true,
+      "detail": {
+        "metaRobots": "noindex, nofollow, noarchive",
+        "title": "Nove Fios — Malharia de autor | O luxo mora no toque",
+        "h1": "O luxo morano toque."
+      }
+    },
+    {
+      "name": "[mobile-390] console limpo e todas as requisições 2xx/3xx",
+      "ok": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "failed": [],
+        "badResponses": []
+      }
+    },
+    {
+      "name": "[mobile-390] nenhuma requisição a terceiros (sem Google Fonts, CDNs ou analytics)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "[mobile-390] 2ª visita na sessão não repete o carregador",
+      "ok": true,
+      "detail": {
+        "jsLoading": false,
+        "display": "none",
+        "hidden": false,
+        "trace": {
+          "sawLoading": false,
+          "loadingAt": null,
+          "releasedAt": null,
+          "hiddenAt": null
+        }
+      }
+    }
+  ],
+  "headers": {
+    "home": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a704f36c7f4aa3f9-GRU",
+      "connection": "keep-alive",
+      "content-encoding": "br",
+      "content-type": "text/html",
+      "date": "Sun, 27 Dec 2026 02:38:45 GMT",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=T5CBgYP5uvtNSCZQR3eRP4AI7FU91HBVtGOD6nBf0Q%2BKANg6uer3Dx9moqJb7iCVgRK7ZElUQ1HcKtHYyRy1mnh%2BNZ5iWcLWgLWwMEQ0Eisn%2BZZy%2BK8wHfiBOOWLU2vlLY2Z2TVpPZAhZxYiyj%2B1HY6%2BPs9WgKvI%2FfV3VO9VMKJD\"}]}",
+      "server": "cloudflare",
+      "transfer-encoding": "chunked",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex, nofollow, noarchive"
+    },
+    "robots": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a704f36d0fcda3f9-GRU",
+      "connection": "keep-alive",
+      "content-length": "26",
+      "content-type": "text/plain",
+      "date": "Sun, 27 Dec 2026 02:38:45 GMT",
+      "etag": "\"7449a33a1700b7073a75b43477194126\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Bwq007DpsXK6%2BZsHVXzhckqbWMOzFBGULBAv05%2BfBEBUjPXvCGqJ5Zw1sAxpnBxKeH1R7uBPe71L5fWu61c5dl6hp9MIkfIQuaN1c7GaGubD%2FYPZKDwBsMwtHz5NZuzvUbjiUiRoayhczK3Oczl8LHU4jEnbUhTl%2F%2Bp7ptDNhmKE\"}]}",
+      "server": "cloudflare",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex, nofollow, noarchive"
+    },
+    "hero": {
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "cache-control": "public, max-age=31536000, immutable",
+      "cf-cache-status": "HIT",
+      "cf-ray": "a704f36ec999ffb4-GRU",
+      "connection": "keep-alive",
+      "content-length": "74421",
+      "content-type": "image/avif",
+      "date": "Sun, 27 Dec 2026 02:38:45 GMT",
+      "etag": "\"b9a68601f54136f8ec5c2f0ea32744c0\"",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z8hEael2kz7Pn0ezvfG7hLmrVEcv2vuZtxwb9vAgfbqyQfDAvIjnFRFl12l2Sg1ciWvrmvXCZL0pu3%2FCWQ62H9qlYEaMkd1q3bZzsBE6Rwm2o04%2FmNz1AjkxflZMZ%2BgZ%2FCo8ZPkLO4f%2BQBjU60%2FLyepDHGgB8K6zQlmY6GY%2FDYYx\"}]}",
+      "server": "cloudflare",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-robots-tag": "noindex, nofollow, noarchive"
+    }
+  },
+  "browser": [
+    {
+      "viewport": {
+        "name": "laptop-1366",
+        "width": 1366,
+        "height": 768
+      },
+      "loadMs": 3756,
+      "info": {
+        "trace": {
+          "sawLoading": true,
+          "loadingAt": 158,
+          "releasedAt": 2291,
+          "hiddenAt": 2959
+        },
+        "loaderHidden": true,
+        "seen": "1",
+        "fonts": [
+          "Fraunces Variable normal",
+          "Fraunces Variable italic",
+          "Manrope Variable normal"
+        ],
+        "heroFont": "\"Fraunces Variable\", Fraunces, Georgia, \"Times New Roman\", serif",
+        "sections": {
+          "inicio": true,
+          "manifesto": true,
+          "colecao": true,
+          "ponto": true,
+          "processo": true,
+          "lookbook": true,
+          "sobre": true,
+          "perguntas": true,
+          "contato": true
+        },
+        "totalImages": 27,
+        "broken": [],
+        "scrollWidth": 1366,
+        "innerWidth": 1366,
+        "metaRobots": "noindex, nofollow, noarchive",
+        "title": "Nove Fios — Malharia de autor | O luxo mora no toque",
+        "h1": "O luxo morano toque.",
+        "jsLoading": false,
+        "lenis": true
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failed": [],
+      "thirdParty": [],
+      "badResponses": [],
+      "second": {
+        "jsLoading": false,
+        "display": "none",
+        "hidden": false,
+        "trace": {
+          "sawLoading": false,
+          "loadingAt": null,
+          "releasedAt": null,
+          "hiddenAt": null
+        }
+      }
+    },
+    {
+      "viewport": {
+        "name": "mobile-390",
+        "width": 390,
+        "height": 844
+      },
+      "loadMs": 3060,
+      "info": {
+        "trace": {
+          "sawLoading": true,
+          "loadingAt": 165,
+          "releasedAt": 2088,
+          "hiddenAt": 2717
+        },
+        "loaderHidden": true,
+        "seen": "1",
+        "fonts": [
+          "Fraunces Variable normal",
+          "Fraunces Variable italic",
+          "Manrope Variable normal"
+        ],
+        "heroFont": "\"Fraunces Variable\", Fraunces, Georgia, \"Times New Roman\", serif",
+        "sections": {
+          "inicio": true,
+          "manifesto": true,
+          "colecao": true,
+          "ponto": true,
+          "processo": true,
+          "lookbook": true,
+          "sobre": true,
+          "perguntas": true,
+          "contato": true
+        },
+        "totalImages": 27,
+        "broken": [],
+        "scrollWidth": 390,
+        "innerWidth": 390,
+        "metaRobots": "noindex, nofollow, noarchive",
+        "title": "Nove Fios — Malharia de autor | O luxo mora no toque",
+        "h1": "O luxo morano toque.",
+        "jsLoading": false,
+        "lenis": true
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failed": [],
+      "thirdParty": [],
+      "badResponses": [],
+      "second": {
+        "jsLoading": false,
+        "display": "none",
+        "hidden": false,
+        "trace": {
+          "sawLoading": false,
+          "loadingAt": null,
+          "releasedAt": null,
+          "hiddenAt": null
+        }
+      }
+    }
+  ]
+}

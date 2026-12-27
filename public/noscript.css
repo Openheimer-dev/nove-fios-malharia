@@ -1,0 +1,28 @@
+/* Sem JavaScript: respostas da FAQ visíveis e controles que dependem de JS ocultos. */
+[data-faq-panel][hidden] {
+  display: block !important;
+}
+
+.menu-toggle,
+.swatches,
+.chips,
+.stitch__swatches,
+.process__sticky,
+.contact-form__submit {
+  display: none !important;
+}
+
+.faq__trigger {
+  pointer-events: none;
+}
+
+.faq__icon {
+  display: none;
+}
+
+[data-reveal],
+[data-reveal-img],
+[data-hero-fade] {
+  opacity: 1 !important;
+  clip-path: none !important;
+}

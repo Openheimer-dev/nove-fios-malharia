@@ -1,0 +1,33 @@
+{
+  "name": "nove-fios-malharia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Template editorial de site para malharia fictícia Nove Fios — GSAP, ScrollTrigger, Lenis e Vite.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "images": "node scripts/optimize-images.mjs",
+    "test": "node scripts/test-site.mjs",
+    "test:a11y": "node scripts/test-a11y.mjs",
+    "capture": "node scripts/capture-sections.mjs",
+    "test:public": "node scripts/test-public.mjs",
+    "pdf": "node scripts/build-pdf.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.11"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.55.0",
+    "pdfjs-dist": "^6.5.438",
+    "sharp": "^0.34.3",
+    "vite": "^7.1.3",
+    "wrangler": "^4.177.0"
+  }
+}
